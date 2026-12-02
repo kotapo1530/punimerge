@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ぷにマージ サポート</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+    line-height: 1.9; color: #4a4458; background: linear-gradient(#ffe6f0, #e6ddff);
+    margin: 0; min-height: 100vh;
+  }
+  .card {
+    max-width: 640px; margin: 60px auto; background: #fff; border-radius: 28px;
+    padding: 44px 30px; box-shadow: 0 8px 30px rgba(0,0,0,.08); text-align: center;
+  }
+  .blobs { position: relative; height: 130px; margin-bottom: 8px; }
+  .blob {
+    width: 110px; height: 110px; border-radius: 50%; position: absolute; top: 10px;
+  }
+  .blob::before, .blob::after {
+    content: ""; position: absolute; top: 44px; width: 12px; height: 16px;
+    border-radius: 50%; background: #4a4458;
+  }
+  .blob::before { left: 34px; } .blob::after { right: 34px; }
+  .pink { background: radial-gradient(circle at 38% 32%, #ffd0e0, #ff9fc4); left: calc(50% - 78px); }
+  .blue { background: radial-gradient(circle at 38% 32%, #cfe0ff, #9fc0ff); left: calc(50% - 28px); }
+  h1 { font-size: 1.5rem; color: #d76b95; margin: .2em 0; }
+  .sub { color: #8a8499; margin-top: 0; }
+  a { color: #d76b95; font-weight: 600; }
+  h2 { font-size: 1.05rem; color: #7b6ea8; margin-top: 2em; }
+  .muted { color: #8a8499; font-size: .9rem; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="blobs"><div class="blob pink"></div><div class="blob blue"></div></div>
+  <h1>ぷにマージ</h1>
+  <p class="sub">ぷにを重ねて育てる、まったり癒しパズル。</p>
+
+  <h2>お問い合わせ・サポート</h2>
+  <p>ご質問・ご要望・不具合のご報告は、以下までお気軽にご連絡ください。</p>
+  <p>📧 <a href="mailto:escapebanana@gmail.com">escapebanana@gmail.com</a></p>
+
+  <h2>プライバシーポリシー</h2>
+  <p><a href="./privacy-policy.html">プライバシーポリシーはこちら</a></p>
+
+  <p class="muted" style="margin-top:2.5em;">© 2026 Kotarou Imura</p>
+</div>
+</body>
+</html>
